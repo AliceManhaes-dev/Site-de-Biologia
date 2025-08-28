@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Teko:wght@600&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+html{
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+    color: #fff;
+    background-color: rgb(11, 22, 59);
+}
+ul{
+    list-style: none;
+}
+nav{
+    max-width: 1120px;
+    margin: auto;
+    padding: 1.5rem 10rem;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-family: Teko;
+    font-size: 2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.lista{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    color: rgb(205, 228, 249);
+}
+
+.lista :visited{
+    color: rgb(205, 228, 249);
+}
+
+.github{
+    font-weight: 600;
+    color: #fff;
+    font-size: 1.5rem;
+}
+.github :visited{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+.cabeca{
+    background-color: rgb(1, 3, 21);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+.hero{
+    max-width: 1120px;
+    height: 60vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6rem;
+
+    padding: 0rem 2rem;
+    margin: auto;
+
+    overflow: clip;
+
+
+}
+
+.herocont{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.imghero{
+    max-width: 40%;
+    column-count:2;
+    gap: 0;
+
+
+}
+.imghero > figure > img{
+    width: 100%;
+    border-radius: 0.5rem;
+    
+
+}
+.hi{
+    background-color:  rgb(5, 10, 28);
+}
+.bio{
+    font-family: Epilogue;
+    font-size: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #718dfb;
+
+}
+.titulo{
+    font-family: Montserrat;
+    font-size: 3.5rem;
+    font-weight: 800;
+
+}
+.linha{
+    border-color: #718dfb;
+}
+.subtitulo{
+    font-family: Inter;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #abcbfc;
+}
+.dois{
+    max-width: 1120px;
+    margin: auto;
+    height: 35vh;
+    margin-top: 2rem;
+    align-items: center;
+    gap: 1rem;
+}
+.teoria{
+    background-color:  rgb(1, 3, 21);
+}
+.titeo{
+    font-family: Teko;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.principal{
+    background-color: rgb(1, 3, 21) ;
+}
+.principio{
+    max-width: 1120px;
+    margin: auto;
+    height: 140vh;
+    margin-top: 2rem;
+    align-items: center;
+    gap: 1rem;
+}
+.hoje{
+    font-family: Teko;
+    font-size: 2.5rem;
+    font-weight: 600;
+    display: flex;
+    flex-direction: row;
+    
+}
+hr{
+    border-color: #718dfb;  
+    margin-bottom: 1rem;
+}
+.abio{
+    color: #88a0ff;
+    margin-bottom: 0.5rem;
+}
+.abiotext{
+    margin-bottom: 1rem;
+}
+.forcavital{
+    color: #88a0ff;
+    margin-bottom: 0.5rem;
+}
+.forcatext{
+    margin-bottom: 1rem;
+}
+.pansp{
+    color: #88a0ff;
+    margin-bottom: 0.5rem;
+}
+.pansptext{
+    margin-bottom: 1rem;
+}
+.cria{
+    color: #88a0ff;
+    margin-bottom: 0.5rem;
+}
+.criatext{
+    margin-bottom: 1rem;
+}
+.biog{
+    color: #88a0ff;
+    margin-bottom: 0.5rem;
+}
+.biogtext{
+    margin-bottom: 1rem;
+}
+.evo{
+    color: #88a0ff;
+    margin-bottom: 0.5rem;
+}
+.evotext{
+    margin-bottom: 1rem;
+}
+.gases{
+    color: #abcbfc;
+    margin-bottom: 1rem;
+}
+.atmosfera{
+    font-weight: 700;
+}
+strong{
+    color: aliceblue;
+}
+.prat{
+    background-color: rgb(3, 5, 27) ;
+}
+.pratica{
+    max-width: 1120px;
+    margin: auto;
+    height: 20vh;
+    margin-top: 2rem;
+    align-items: center;
+    gap: 1rem;
+}
+.mas{
+    font-family: Teko;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.cardcont{
+    padding: 0rem 10rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+    
+}
+.cardum{
+    background-color: rgb(21, 27, 59);
+    padding: 2rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex-basis: 29rem;
+}
+.gerais{
+    font-family: Montserrat;
+    font-size: 1.5rem;
+    color: #abcbfc;
+}
+.aiba{
+    color: #eaedf7;
+}
+.aiba :visited{
+    color: #eaedf7;
+}
+.cardois{
+    background-color: rgb(21, 27, 59);
+    padding: 2rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex-basis: 29rem;
+}
+.quim{
+    font-family: Montserrat;
+    font-size: 1.5rem;
+    color: #abcbfc;
+}
+.saibam{
+    color: #eaedf7;
+}
+.saibam :visited{
+    color: #eaedf7;
+}
+.cardtres{
+    background-color: rgb(21, 27, 59);
+    padding: 2rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex-basis: 29rem;
+}
+.cit{
+    font-family: Montserrat;
+    font-size: 1.5rem;
+    color: #abcbfc;
+}
+.saim{
+    color: #eaedf7;
+}
+.saim :visited{
+    color: #eaedf7;
+}
+.cardquatro{
+    background-color: rgb(21, 27, 59);
+    padding: 2rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex-basis: 29rem;
+}
+.energ{
+    font-family: Montserrat;
+    font-size: 1.5rem;
+    color: #abcbfc;
+}
+.mia{
+    color: #eaedf7;
+}
+.mia :visited{
+    color: #eaedf7;
+}
+.foot{
+    background-color:rgb(1, 3, 21) ;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
